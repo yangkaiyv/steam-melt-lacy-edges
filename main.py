@@ -1,11 +1,12 @@
 """Steam-Melt Lacy Edges — a one-line cheeseburger recipe.
 
-Writes the recipe (153 characters, under the 160 limit) to
-/output/entry.txt, as the make.fun program/v1 harness expects.
-The patty is smashed paper-thin so its edges crisp lacy, and the
-American cheese melts in steam rather than on dry heat, the way
-the classic fast-food original stays molten in the middle.
-Pickles, onion, ketchup and mustard keep it true to the classic.
+The whole entry is a single line of 153 characters, inside the
+160-character cap, written to /output/entry.txt for the harness.
+Smashing the beef paper-thin gives crisp, lacy edges; covering
+the cheese so it melts in trapped steam keeps the centre molten
+instead of drying out on the griddle. A bun toasted in beef fat,
+plus pickles, onion and the ketchup-mustard pair, finishes the
+classic fast-food build the line describes.
 """
 
 import os
