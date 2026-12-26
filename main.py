@@ -5,6 +5,7 @@ Writes the recipe (153 characters, under the 160 limit) to
 The patty is smashed paper-thin so its edges crisp lacy, and the
 American cheese melts in steam rather than on dry heat, the way
 the classic fast-food original stays molten in the middle.
+Pickles, onion, ketchup and mustard keep it true to the classic.
 """
 
 import os
